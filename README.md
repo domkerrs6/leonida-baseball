@@ -4,7 +4,7 @@
 
 ![release](https://img.shields.io/badge/release-beta-orange) ![game](https://img.shields.io/badge/GTA%20VI%20PC-1.0.2.1-blue) ![loader](https://img.shields.io/badge/VISE-0.7.1%2B-green) ![mode](https://img.shields.io/badge/story%20mode-only-lightgrey)
 
-![Leonida Baseball](screenshots/01-abertura.png)
+![Leonida Baseball](screenshots/thumbnail-baseball-gta6.jpg)
 
 **[Português abaixo](#português)**
 
@@ -21,7 +21,8 @@
 
 | | | |
 |---|---|---|
-| ![At bat](screenshots/03-na-espera.png) | ![Pitching](screenshots/07-soltando-a-bola.png) | ![The field](screenshots/02-campo-do-alto.png) |
+| ![Screenshot](screenshots/screenshot-8.jpg) | ![Screenshot](screenshots/screenshot-28.jpg) | ![Screenshot](screenshots/screenshot-52.jpg) |
+ | ![Screenshot](screenshots/screenshot-74.jpg) | ![Screenshot](screenshots/screenshot-92.jpg) | |
 
 ## Requirements
 
